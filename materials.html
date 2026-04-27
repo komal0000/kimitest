@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Materials video hero with leather and fabric textures.">
+    <meta name="theme-color" content="#17100c">
+    <title>Materials Video Hero</title>
+    <link rel="preload" as="image" href="assets/posters/materials.webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/showcase.css">
+    <script src="assets/js/hero.js" defer></script>
+  </head>
+  <body>
+    <main class="hero theme-materials" style="--poster: url('assets/posters/materials.webp')" data-video-hero>
+      <video class="hero__video" data-hero-video muted loop playsinline preload="metadata" poster="assets/posters/materials.webp" aria-hidden="true">
+        <source data-src="assets/videos/materials.mp4" type="video/mp4">
+      </video>
+
+      <nav class="site-nav" aria-label="Showcase pages">
+        <a class="brand" href="index.html">Video Hero</a>
+        <div class="nav-links">
+          <a href="nature.html">Nature</a>
+          <a href="still-life.html">Still Life</a>
+          <a href="materials.html" aria-current="page">Materials</a>
+          <a href="metal-parts.html">Metal Parts</a>
+        </div>
+      </nav>
+
+      <section class="hero__content" aria-labelledby="hero-title">
+        <p class="eyebrow">03 / Materials</p>
+        <h1 id="hero-title">Leather / Fabric</h1>
+        <p class="lede">Grain, weave, stitched edges, and grazing light across softened folds.</p>
+        <div class="actions">
+          <a class="button button--primary" href="index.html#showcases">View Collection</a>
+          <a class="button" href="metal-parts.html">Next Theme</a>
+        </div>
+      </section>
+
+      <button class="motion-toggle" type="button" data-video-toggle aria-label="Pause background video">
+        <span data-video-icon aria-hidden="true">||</span>
+      </button>
+    </main>
+  </body>
+</html>

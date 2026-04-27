@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Nature video hero with forest and ocean textures.">
+    <meta name="theme-color" content="#07130f">
+    <title>Nature Video Hero</title>
+    <link rel="preload" as="image" href="assets/posters/nature.webp" fetchpriority="high">
+    <link rel="stylesheet" href="assets/css/showcase.css">
+    <script src="assets/js/hero.js" defer></script>
+  </head>
+  <body>
+    <main class="hero theme-nature" style="--poster: url('assets/posters/nature.webp')" data-video-hero>
+      <video class="hero__video" data-hero-video muted loop playsinline preload="metadata" poster="assets/posters/nature.webp" aria-hidden="true">
+        <source data-src="assets/videos/nature.mp4" type="video/mp4">
+      </video>
+
+      <nav class="site-nav" aria-label="Showcase pages">
+        <a class="brand" href="index.html">Video Hero</a>
+        <div class="nav-links">
+          <a href="nature.html" aria-current="page">Nature</a>
+          <a href="still-life.html">Still Life</a>
+          <a href="materials.html">Materials</a>
+          <a href="metal-parts.html">Metal Parts</a>
+        </div>
+      </nav>
+
+      <section class="hero__content" aria-labelledby="hero-title">
+        <p class="eyebrow">01 / Nature</p>
+        <h1 id="hero-title">Forest / Ocean</h1>
+        <p class="lede">A quiet boundary of tide, canopy, wet bark, and morning light.</p>
+        <div class="actions">
+          <a class="button button--primary" href="index.html#showcases">View Collection</a>
+          <a class="button" href="still-life.html">Next Theme</a>
+        </div>
+      </section>
+
+      <button class="motion-toggle" type="button" data-video-toggle aria-label="Pause background video">
+        <span data-video-icon aria-hidden="true">||</span>
+      </button>
+    </main>
+  </body>
+</html>

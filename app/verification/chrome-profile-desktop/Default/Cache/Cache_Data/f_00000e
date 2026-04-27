@@ -1,0 +1,216 @@
+export const naturePage = {
+  hero: {
+    caption: "01 / NATURE",
+    headline: "FOREST / OCEAN",
+    subhead: "Canopy, tide, wet bark, and morning haze held in a single quiet opening.",
+    ctaText: "VIEW COLLECTION",
+    ctaHref: "#collection",
+    secondaryCtaText: "NEXT THEME",
+    secondaryCtaHref: "/still-life",
+    videoSrc: "/videos/nature-hero.mp4",
+    posterSrc: "/images/nature-poster.webp"
+  },
+  showcase: {
+    caption: "OCEAN VISTAS",
+    headline: "COASTAL SERENITY",
+    subhead: "Experience the rhythm of the tides",
+    ctaText: "DISCOVER MORE",
+    videoSrc: "/videos/nature-ocean.mp4",
+    posterSrc: "/images/nature-poster.webp"
+  },
+  featured: {
+    caption: "FEATURED LANDSCAPE",
+    headline: "MOUNTAIN DAWN",
+    body: "Witness the first light breaking over mist-covered peaks. Our nature collection captures these ephemeral moments of transcendent beauty, preserved for those who seek the extraordinary.",
+    ctaText: "VIEW GALLERY",
+    imageSrc: "/images/nature-featured.jpg",
+    imageAlt: "Mountain landscape at dawn"
+  },
+  collection: {
+    caption: "THE COLLECTION",
+    headline: "ELEMENTS OF EARTH",
+    products: [
+      { name: "Forest Whisper", price: "From $120", image: "/images/nature-product-1.jpg" },
+      { name: "Ocean's Edge", price: "From $150", image: "/images/nature-product-2.jpg" },
+      { name: "Alpine Mirror", price: "From $180", image: "/images/nature-product-3.jpg" }
+    ]
+  },
+  brand: {
+    headline: "TRUE TO NATURE",
+    body: "We venture into the wild to capture moments that words cannot describe. Each frame is a testament to the enduring power and delicate beauty of the natural world.",
+    ctaText: "OUR PHILOSOPHY",
+    videoSrc: "/videos/nature-hero.mp4",
+    posterSrc: "/images/nature-poster.webp"
+  },
+  instagram: {
+    headline: "FOLLOW THE JOURNEY",
+    body: "Join our community of nature enthusiasts and explorers.",
+    handle: "@opulence_nature",
+    ctaText: "FOLLOW US",
+    videoSrc: "/videos/nature-ocean.mp4",
+    posterSrc: "/images/nature-poster.webp"
+  }
+};
+export const stillLifePage = {
+  hero: {
+    caption: "02 / STILL LIFE",
+    headline: "CERAMIC / GLASS",
+    subhead: "Matte glaze, translucent rims, linen grain, and slow window reflection.",
+    ctaText: "VIEW COLLECTION",
+    ctaHref: "#collection",
+    secondaryCtaText: "NEXT THEME",
+    secondaryCtaHref: "/materials",
+    videoSrc: "/videos/still-life-hero.mp4",
+    posterSrc: "/images/still-life-poster.webp"
+  },
+  showcase: {
+    caption: "GLASS & LIGHT",
+    headline: "TRANSLUCENT ART",
+    subhead: "Where light meets craftsmanship",
+    ctaText: "DISCOVER MORE",
+    videoSrc: "/videos/still-life-showcase.mp4",
+    posterSrc: "/images/still-life-poster.webp"
+  },
+  featured: {
+    caption: "SIGNATURE PIECE",
+    headline: "THE ARTISAN VASE",
+    body: "Each vessel begins as raw clay on the potter's wheel, shaped by hands that understand the dialogue between material and maker. Fired at precise temperatures to achieve surfaces that beg to be touched.",
+    ctaText: "VIEW DETAILS",
+    imageSrc: "/images/still-life-featured.jpg",
+    imageAlt: "Artisan ceramic vase",
+    reversed: true
+  },
+  collection: {
+    caption: "THE COLLECTION",
+    headline: "OBJECTS OF BEAUTY",
+    products: [
+      { name: "Earth Bowl Set", price: "From $85", image: "/images/still-life-product-1.jpg" },
+      { name: "Amber Glassware", price: "From $120", image: "/images/still-life-product-2.jpg" },
+      { name: "Heritage Tea Set", price: "From $200", image: "/images/still-life-product-3.jpg" }
+    ]
+  },
+  brand: {
+    headline: "CRAFTED WITH INTENTION",
+    body: "We collaborate with master artisans who have dedicated their lives to perfecting their craft. Every piece tells a story of patience, precision, and an unwavering commitment to excellence.",
+    ctaText: "OUR PROCESS",
+    videoSrc: "/videos/still-life-hero.mp4",
+    posterSrc: "/images/still-life-poster.webp"
+  },
+  instagram: {
+    headline: "FOLLOW THE CRAFT",
+    body: "Behind the scenes with our artisan partners and their creative process.",
+    handle: "@opulence_stilllife",
+    ctaText: "FOLLOW US",
+    videoSrc: "/videos/still-life-showcase.mp4",
+    posterSrc: "/images/still-life-poster.webp"
+  }
+};
+export const materialsPage = {
+  hero: {
+    caption: "03 / MATERIALS",
+    headline: "LEATHER / FABRIC",
+    subhead: "Grain, weave, stitched edges, and grazing light across softened folds.",
+    ctaText: "VIEW COLLECTION",
+    ctaHref: "#collection",
+    secondaryCtaText: "NEXT THEME",
+    secondaryCtaHref: "/metal-parts",
+    videoSrc: "/videos/materials-hero.mp4",
+    posterSrc: "/images/materials-poster.webp"
+  },
+  showcase: {
+    caption: "NATURAL GRAIN",
+    headline: "THE ART OF LEATHER",
+    subhead: "Discover our material library",
+    ctaText: "SEE MATERIALS",
+    videoSrc: "/videos/materials-showcase.mp4",
+    posterSrc: "/images/materials-poster.webp"
+  },
+  featured: {
+    caption: "FEATURED MATERIAL",
+    headline: "HERITAGE LEATHER",
+    body: "Sourced from family-owned tanneries that have perfected their craft over generations. Our full-grain leather develops a rich patina unique to its journey with you — no two pieces age the same way.",
+    ctaText: "EXPLORE LEATHER",
+    imageSrc: "/images/materials-featured.jpg",
+    imageAlt: "Heritage leather texture"
+  },
+  collection: {
+    caption: "THE COLLECTION",
+    headline: "TEXTURES FOR EVERY TOUCH",
+    products: [
+      { name: "Classic Belt", price: "From $95", image: "/images/materials-product-1.jpg" },
+      { name: "Linen Weave", price: "From $75", image: "/images/materials-product-2.jpg" },
+      { name: "Herringbone Wool", price: "From $110", image: "/images/materials-product-3.jpg" }
+    ]
+  },
+  brand: {
+    headline: "MATERIAL FIRST",
+    body: "We begin with the finest raw materials and let their natural beauty guide our designs. Sustainability isn't a feature — it's the foundation of everything we create.",
+    ctaText: "OUR STORY",
+    videoSrc: "/videos/materials-hero.mp4",
+    posterSrc: "/images/materials-poster.webp"
+  },
+  instagram: {
+    headline: "FOLLOW THE TEXTURE",
+    body: "A closer look at the materials that define our collections.",
+    handle: "@opulence_materials",
+    ctaText: "FOLLOW US",
+    videoSrc: "/videos/materials-showcase.mp4",
+    posterSrc: "/images/materials-poster.webp"
+  }
+};
+export const metalPartsPage = {
+  hero: {
+    caption: "04 / METAL PARTS",
+    headline: "GEARS / STEEL",
+    subhead: "Machined teeth, brushed planes, oiled bevels, and cool specular shadow.",
+    ctaText: "VIEW COLLECTION",
+    ctaHref: "#collection",
+    secondaryCtaText: "NEXT THEME",
+    secondaryCtaHref: "/",
+    videoSrc: "/videos/metal-parts-hero.mp4",
+    posterSrc: "/images/metal-parts-poster.webp"
+  },
+  showcase: {
+    caption: "AEROSPACE GRADE",
+    headline: "BUILT TO ENDURE",
+    subhead: "Discover precision engineering",
+    ctaText: "SEE COMPONENTS",
+    videoSrc: "/videos/metal-parts-showcase.mp4",
+    posterSrc: "/images/metal-parts-poster.webp"
+  },
+  featured: {
+    caption: "SIGNATURE COMPONENT",
+    headline: "THE GEAR ASSEMBLY",
+    body: "Machined from solid 6061-T6 aluminum billet, each gear is cut to micron-level precision. Hand-polished and assembled by engineers who understand that perfection lives in the details.",
+    ctaText: "VIEW DETAILS",
+    imageSrc: "/images/metal-parts-featured.jpg",
+    imageAlt: "Precision gear assembly",
+    reversed: true
+  },
+  collection: {
+    caption: "THE COLLECTION",
+    headline: "COMPONENTS FOR EVERY BUILD",
+    products: [
+      { name: "CNC Bezel", price: "From $145", image: "/images/metal-parts-product-1.jpg" },
+      { name: "Gear Set", price: "From $180", image: "/images/metal-parts-product-2.jpg" },
+      { name: "Control Knob", price: "From $65", image: "/images/metal-parts-product-3.jpg" }
+    ]
+  },
+  brand: {
+    headline: "ENGINEERED PERFECTION",
+    body: "From raw billet to finished component, every step is controlled, measured, and refined. We believe that engineering is not just about function — it is about the poetry of precision.",
+    ctaText: "OUR PROCESS",
+    videoSrc: "/videos/metal-parts-hero.mp4",
+    posterSrc: "/images/metal-parts-poster.webp"
+  },
+  instagram: {
+    headline: "FOLLOW THE BUILD",
+    body: "Behind the machine — our engineering process from concept to creation.",
+    handle: "@opulence_metal",
+    ctaText: "FOLLOW US",
+    videoSrc: "/videos/metal-parts-showcase.mp4",
+    posterSrc: "/images/metal-parts-poster.webp"
+  }
+};
+
+//# sourceMappingURL=data:application/json;base64,eyJ2ZXJzaW9uIjozLCJzb3VyY2VzIjpbInBhZ2VzLnRzIl0sInNvdXJjZXNDb250ZW50IjpbImV4cG9ydCBjb25zdCBuYXR1cmVQYWdlID0ge1xuICBoZXJvOiB7XG4gICAgY2FwdGlvbjogJzAxIC8gTkFUVVJFJyxcbiAgICBoZWFkbGluZTogJ0ZPUkVTVCAvIE9DRUFOJyxcbiAgICBzdWJoZWFkOiAnQ2Fub3B5LCB0aWRlLCB3ZXQgYmFyaywgYW5kIG1vcm5pbmcgaGF6ZSBoZWxkIGluIGEgc2luZ2xlIHF1aWV0IG9wZW5pbmcuJyxcbiAgICBjdGFUZXh0OiAnVklFVyBDT0xMRUNUSU9OJyxcbiAgICBjdGFIcmVmOiAnI2NvbGxlY3Rpb24nLFxuICAgIHNlY29uZGFyeUN0YVRleHQ6ICdORVhUIFRIRU1FJyxcbiAgICBzZWNvbmRhcnlDdGFIcmVmOiAnL3N0aWxsLWxpZmUnLFxuICAgIHZpZGVvU3JjOiAnL3ZpZGVvcy9uYXR1cmUtaGVyby5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvbmF0dXJlLXBvc3Rlci53ZWJwJyxcbiAgfSxcbiAgc2hvd2Nhc2U6IHtcbiAgICBjYXB0aW9uOiAnT0NFQU4gVklTVEFTJyxcbiAgICBoZWFkbGluZTogJ0NPQVNUQUwgU0VSRU5JVFknLFxuICAgIHN1YmhlYWQ6ICdFeHBlcmllbmNlIHRoZSByaHl0aG0gb2YgdGhlIHRpZGVzJyxcbiAgICBjdGFUZXh0OiAnRElTQ09WRVIgTU9SRScsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL25hdHVyZS1vY2Vhbi5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvbmF0dXJlLXBvc3Rlci53ZWJwJyxcbiAgfSxcbiAgZmVhdHVyZWQ6IHtcbiAgICBjYXB0aW9uOiAnRkVBVFVSRUQgTEFORFNDQVBFJyxcbiAgICBoZWFkbGluZTogJ01PVU5UQUlOIERBV04nLFxuICAgIGJvZHk6ICdXaXRuZXNzIHRoZSBmaXJzdCBsaWdodCBicmVha2luZyBvdmVyIG1pc3QtY292ZXJlZCBwZWFrcy4gT3VyIG5hdHVyZSBjb2xsZWN0aW9uIGNhcHR1cmVzIHRoZXNlIGVwaGVtZXJhbCBtb21lbnRzIG9mIHRyYW5zY2VuZGVudCBiZWF1dHksIHByZXNlcnZlZCBmb3IgdGhvc2Ugd2hvIHNlZWsgdGhlIGV4dHJhb3JkaW5hcnkuJyxcbiAgICBjdGFUZXh0OiAnVklFVyBHQUxMRVJZJyxcbiAgICBpbWFnZVNyYzogJy9pbWFnZXMvbmF0dXJlLWZlYXR1cmVkLmpwZycsXG4gICAgaW1hZ2VBbHQ6ICdNb3VudGFpbiBsYW5kc2NhcGUgYXQgZGF3bicsXG4gIH0sXG4gIGNvbGxlY3Rpb246IHtcbiAgICBjYXB0aW9uOiAnVEhFIENPTExFQ1RJT04nLFxuICAgIGhlYWRsaW5lOiAnRUxFTUVOVFMgT0YgRUFSVEgnLFxuICAgIHByb2R1Y3RzOiBbXG4gICAgICB7IG5hbWU6ICdGb3Jlc3QgV2hpc3BlcicsIHByaWNlOiAnRnJvbSAkMTIwJywgaW1hZ2U6ICcvaW1hZ2VzL25hdHVyZS1wcm9kdWN0LTEuanBnJyB9LFxuICAgICAgeyBuYW1lOiAnT2NlYW5cXHUwMDI3cyBFZGdlJywgcHJpY2U6ICdGcm9tICQxNTAnLCBpbWFnZTogJy9pbWFnZXMvbmF0dXJlLXByb2R1Y3QtMi5qcGcnIH0sXG4gICAgICB7IG5hbWU6ICdBbHBpbmUgTWlycm9yJywgcHJpY2U6ICdGcm9tICQxODAnLCBpbWFnZTogJy9pbWFnZXMvbmF0dXJlLXByb2R1Y3QtMy5qcGcnIH0sXG4gICAgXSxcbiAgfSxcbiAgYnJhbmQ6IHtcbiAgICBoZWFkbGluZTogJ1RSVUUgVE8gTkFUVVJFJyxcbiAgICBib2R5OiAnV2UgdmVudHVyZSBpbnRvIHRoZSB3aWxkIHRvIGNhcHR1cmUgbW9tZW50cyB0aGF0IHdvcmRzIGNhbm5vdCBkZXNjcmliZS4gRWFjaCBmcmFtZSBpcyBhIHRlc3RhbWVudCB0byB0aGUgZW5kdXJpbmcgcG93ZXIgYW5kIGRlbGljYXRlIGJlYXV0eSBvZiB0aGUgbmF0dXJhbCB3b3JsZC4nLFxuICAgIGN0YVRleHQ6ICdPVVIgUEhJTE9TT1BIWScsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL25hdHVyZS1oZXJvLm1wNCcsXG4gICAgcG9zdGVyU3JjOiAnL2ltYWdlcy9uYXR1cmUtcG9zdGVyLndlYnAnLFxuICB9LFxuICBpbnN0YWdyYW06IHtcbiAgICBoZWFkbGluZTogJ0ZPTExPVyBUSEUgSk9VUk5FWScsXG4gICAgYm9keTogJ0pvaW4gb3VyIGNvbW11bml0eSBvZiBuYXR1cmUgZW50aHVzaWFzdHMgYW5kIGV4cGxvcmVycy4nLFxuICAgIGhhbmRsZTogJ0BvcHVsZW5jZV9uYXR1cmUnLFxuICAgIGN0YVRleHQ6ICdGT0xMT1cgVVMnLFxuICAgIHZpZGVvU3JjOiAnL3ZpZGVvcy9uYXR1cmUtb2NlYW4ubXA0JyxcbiAgICBwb3N0ZXJTcmM6ICcvaW1hZ2VzL25hdHVyZS1wb3N0ZXIud2VicCcsXG4gIH0sXG59O1xuXG5leHBvcnQgY29uc3Qgc3RpbGxMaWZlUGFnZSA9IHtcbiAgaGVybzoge1xuICAgIGNhcHRpb246ICcwMiAvIFNUSUxMIExJRkUnLFxuICAgIGhlYWRsaW5lOiAnQ0VSQU1JQyAvIEdMQVNTJyxcbiAgICBzdWJoZWFkOiAnTWF0dGUgZ2xhemUsIHRyYW5zbHVjZW50IHJpbXMsIGxpbmVuIGdyYWluLCBhbmQgc2xvdyB3aW5kb3cgcmVmbGVjdGlvbi4nLFxuICAgIGN0YVRleHQ6ICdWSUVXIENPTExFQ1RJT04nLFxuICAgIGN0YUhyZWY6ICcjY29sbGVjdGlvbicsXG4gICAgc2Vjb25kYXJ5Q3RhVGV4dDogJ05FWFQgVEhFTUUnLFxuICAgIHNlY29uZGFyeUN0YUhyZWY6ICcvbWF0ZXJpYWxzJyxcbiAgICB2aWRlb1NyYzogJy92aWRlb3Mvc3RpbGwtbGlmZS1oZXJvLm1wNCcsXG4gICAgcG9zdGVyU3JjOiAnL2ltYWdlcy9zdGlsbC1saWZlLXBvc3Rlci53ZWJwJyxcbiAgfSxcbiAgc2hvd2Nhc2U6IHtcbiAgICBjYXB0aW9uOiAnR0xBU1MgXFx1MDAyNiBMSUdIVCcsXG4gICAgaGVhZGxpbmU6ICdUUkFOU0xVQ0VOVCBBUlQnLFxuICAgIHN1YmhlYWQ6ICdXaGVyZSBsaWdodCBtZWV0cyBjcmFmdHNtYW5zaGlwJyxcbiAgICBjdGFUZXh0OiAnRElTQ09WRVIgTU9SRScsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL3N0aWxsLWxpZmUtc2hvd2Nhc2UubXA0JyxcbiAgICBwb3N0ZXJTcmM6ICcvaW1hZ2VzL3N0aWxsLWxpZmUtcG9zdGVyLndlYnAnLFxuICB9LFxuICBmZWF0dXJlZDoge1xuICAgIGNhcHRpb246ICdTSUdOQVRVUkUgUElFQ0UnLFxuICAgIGhlYWRsaW5lOiAnVEhFIEFSVElTQU4gVkFTRScsXG4gICAgYm9keTogJ0VhY2ggdmVzc2VsIGJlZ2lucyBhcyByYXcgY2xheSBvbiB0aGUgcG90dGVyXFwncyB3aGVlbCwgc2hhcGVkIGJ5IGhhbmRzIHRoYXQgdW5kZXJzdGFuZCB0aGUgZGlhbG9ndWUgYmV0d2VlbiBtYXRlcmlhbCBhbmQgbWFrZXIuIEZpcmVkIGF0IHByZWNpc2UgdGVtcGVyYXR1cmVzIHRvIGFjaGlldmUgc3VyZmFjZXMgdGhhdCBiZWcgdG8gYmUgdG91Y2hlZC4nLFxuICAgIGN0YVRleHQ6ICdWSUVXIERFVEFJTFMnLFxuICAgIGltYWdlU3JjOiAnL2ltYWdlcy9zdGlsbC1saWZlLWZlYXR1cmVkLmpwZycsXG4gICAgaW1hZ2VBbHQ6ICdBcnRpc2FuIGNlcmFtaWMgdmFzZScsXG4gICAgcmV2ZXJzZWQ6IHRydWUsXG4gIH0sXG4gIGNvbGxlY3Rpb246IHtcbiAgICBjYXB0aW9uOiAnVEhFIENPTExFQ1RJT04nLFxuICAgIGhlYWRsaW5lOiAnT0JKRUNUUyBPRiBCRUFVVFknLFxuICAgIHByb2R1Y3RzOiBbXG4gICAgICB7IG5hbWU6ICdFYXJ0aCBCb3dsIFNldCcsIHByaWNlOiAnRnJvbSAkODUnLCBpbWFnZTogJy9pbWFnZXMvc3RpbGwtbGlmZS1wcm9kdWN0LTEuanBnJyB9LFxuICAgICAgeyBuYW1lOiAnQW1iZXIgR2xhc3N3YXJlJywgcHJpY2U6ICdGcm9tICQxMjAnLCBpbWFnZTogJy9pbWFnZXMvc3RpbGwtbGlmZS1wcm9kdWN0LTIuanBnJyB9LFxuICAgICAgeyBuYW1lOiAnSGVyaXRhZ2UgVGVhIFNldCcsIHByaWNlOiAnRnJvbSAkMjAwJywgaW1hZ2U6ICcvaW1hZ2VzL3N0aWxsLWxpZmUtcHJvZHVjdC0zLmpwZycgfSxcbiAgICBdLFxuICB9LFxuICBicmFuZDoge1xuICAgIGhlYWRsaW5lOiAnQ1JBRlRFRCBXSVRIIElOVEVOVElPTicsXG4gICAgYm9keTogJ1dlIGNvbGxhYm9yYXRlIHdpdGggbWFzdGVyIGFydGlzYW5zIHdobyBoYXZlIGRlZGljYXRlZCB0aGVpciBsaXZlcyB0byBwZXJmZWN0aW5nIHRoZWlyIGNyYWZ0LiBFdmVyeSBwaWVjZSB0ZWxscyBhIHN0b3J5IG9mIHBhdGllbmNlLCBwcmVjaXNpb24sIGFuZCBhbiB1bndhdmVyaW5nIGNvbW1pdG1lbnQgdG8gZXhjZWxsZW5jZS4nLFxuICAgIGN0YVRleHQ6ICdPVVIgUFJPQ0VTUycsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL3N0aWxsLWxpZmUtaGVyby5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvc3RpbGwtbGlmZS1wb3N0ZXIud2VicCcsXG4gIH0sXG4gIGluc3RhZ3JhbToge1xuICAgIGhlYWRsaW5lOiAnRk9MTE9XIFRIRSBDUkFGVCcsXG4gICAgYm9keTogJ0JlaGluZCB0aGUgc2NlbmVzIHdpdGggb3VyIGFydGlzYW4gcGFydG5lcnMgYW5kIHRoZWlyIGNyZWF0aXZlIHByb2Nlc3MuJyxcbiAgICBoYW5kbGU6ICdAb3B1bGVuY2Vfc3RpbGxsaWZlJyxcbiAgICBjdGFUZXh0OiAnRk9MTE9XIFVTJyxcbiAgICB2aWRlb1NyYzogJy92aWRlb3Mvc3RpbGwtbGlmZS1zaG93Y2FzZS5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvc3RpbGwtbGlmZS1wb3N0ZXIud2VicCcsXG4gIH0sXG59O1xuXG5leHBvcnQgY29uc3QgbWF0ZXJpYWxzUGFnZSA9IHtcbiAgaGVybzoge1xuICAgIGNhcHRpb246ICcwMyAvIE1BVEVSSUFMUycsXG4gICAgaGVhZGxpbmU6ICdMRUFUSEVSIC8gRkFCUklDJyxcbiAgICBzdWJoZWFkOiAnR3JhaW4sIHdlYXZlLCBzdGl0Y2hlZCBlZGdlcywgYW5kIGdyYXppbmcgbGlnaHQgYWNyb3NzIHNvZnRlbmVkIGZvbGRzLicsXG4gICAgY3RhVGV4dDogJ1ZJRVcgQ09MTEVDVElPTicsXG4gICAgY3RhSHJlZjogJyNjb2xsZWN0aW9uJyxcbiAgICBzZWNvbmRhcnlDdGFUZXh0OiAnTkVYVCBUSEVNRScsXG4gICAgc2Vjb25kYXJ5Q3RhSHJlZjogJy9tZXRhbC1wYXJ0cycsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL21hdGVyaWFscy1oZXJvLm1wNCcsXG4gICAgcG9zdGVyU3JjOiAnL2ltYWdlcy9tYXRlcmlhbHMtcG9zdGVyLndlYnAnLFxuICB9LFxuICBzaG93Y2FzZToge1xuICAgIGNhcHRpb246ICdOQVRVUkFMIEdSQUlOJyxcbiAgICBoZWFkbGluZTogJ1RIRSBBUlQgT0YgTEVBVEhFUicsXG4gICAgc3ViaGVhZDogJ0Rpc2NvdmVyIG91ciBtYXRlcmlhbCBsaWJyYXJ5JyxcbiAgICBjdGFUZXh0OiAnU0VFIE1BVEVSSUFMUycsXG4gICAgdmlkZW9TcmM6ICcvdmlkZW9zL21hdGVyaWFscy1zaG93Y2FzZS5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvbWF0ZXJpYWxzLXBvc3Rlci53ZWJwJyxcbiAgfSxcbiAgZmVhdHVyZWQ6IHtcbiAgICBjYXB0aW9uOiAnRkVBVFVSRUQgTUFURVJJQUwnLFxuICAgIGhlYWRsaW5lOiAnSEVSSVRBR0UgTEVBVEhFUicsXG4gICAgYm9keTogJ1NvdXJjZWQgZnJvbSBmYW1pbHktb3duZWQgdGFubmVyaWVzIHRoYXQgaGF2ZSBwZXJmZWN0ZWQgdGhlaXIgY3JhZnQgb3ZlciBnZW5lcmF0aW9ucy4gT3VyIGZ1bGwtZ3JhaW4gbGVhdGhlciBkZXZlbG9wcyBhIHJpY2ggcGF0aW5hIHVuaXF1ZSB0byBpdHMgam91cm5leSB3aXRoIHlvdSDigJQgbm8gdHdvIHBpZWNlcyBhZ2UgdGhlIHNhbWUgd2F5LicsXG4gICAgY3RhVGV4dDogJ0VYUExPUkUgTEVBVEhFUicsXG4gICAgaW1hZ2VTcmM6ICcvaW1hZ2VzL21hdGVyaWFscy1mZWF0dXJlZC5qcGcnLFxuICAgIGltYWdlQWx0OiAnSGVyaXRhZ2UgbGVhdGhlciB0ZXh0dXJlJyxcbiAgfSxcbiAgY29sbGVjdGlvbjoge1xuICAgIGNhcHRpb246ICdUSEUgQ09MTEVDVElPTicsXG4gICAgaGVhZGxpbmU6ICdURVhUVVJFUyBGT1IgRVZFUlkgVE9VQ0gnLFxuICAgIHByb2R1Y3RzOiBbXG4gICAgICB7IG5hbWU6ICdDbGFzc2ljIEJlbHQnLCBwcmljZTogJ0Zyb20gJDk1JywgaW1hZ2U6ICcvaW1hZ2VzL21hdGVyaWFscy1wcm9kdWN0LTEuanBnJyB9LFxuICAgICAgeyBuYW1lOiAnTGluZW4gV2VhdmUnLCBwcmljZTogJ0Zyb20gJDc1JywgaW1hZ2U6ICcvaW1hZ2VzL21hdGVyaWFscy1wcm9kdWN0LTIuanBnJyB9LFxuICAgICAgeyBuYW1lOiAnSGVycmluZ2JvbmUgV29vbCcsIHByaWNlOiAnRnJvbSAkMTEwJywgaW1hZ2U6ICcvaW1hZ2VzL21hdGVyaWFscy1wcm9kdWN0LTMuanBnJyB9LFxuICAgIF0sXG4gIH0sXG4gIGJyYW5kOiB7XG4gICAgaGVhZGxpbmU6ICdNQVRFUklBTCBGSVJTVCcsXG4gICAgYm9keTogJ1dlIGJlZ2luIHdpdGggdGhlIGZpbmVzdCByYXcgbWF0ZXJpYWxzIGFuZCBsZXQgdGhlaXIgbmF0dXJhbCBiZWF1dHkgZ3VpZGUgb3VyIGRlc2lnbnMuIFN1c3RhaW5hYmlsaXR5IGlzblxcJ3QgYSBmZWF0dXJlIOKAlCBpdFxcJ3MgdGhlIGZvdW5kYXRpb24gb2YgZXZlcnl0aGluZyB3ZSBjcmVhdGUuJyxcbiAgICBjdGFUZXh0OiAnT1VSIFNUT1JZJyxcbiAgICB2aWRlb1NyYzogJy92aWRlb3MvbWF0ZXJpYWxzLWhlcm8ubXA0JyxcbiAgICBwb3N0ZXJTcmM6ICcvaW1hZ2VzL21hdGVyaWFscy1wb3N0ZXIud2VicCcsXG4gIH0sXG4gIGluc3RhZ3JhbToge1xuICAgIGhlYWRsaW5lOiAnRk9MTE9XIFRIRSBURVhUVVJFJyxcbiAgICBib2R5OiAnQSBjbG9zZXIgbG9vayBhdCB0aGUgbWF0ZXJpYWxzIHRoYXQgZGVmaW5lIG91ciBjb2xsZWN0aW9ucy4nLFxuICAgIGhhbmRsZTogJ0BvcHVsZW5jZV9tYXRlcmlhbHMnLFxuICAgIGN0YVRleHQ6ICdGT0xMT1cgVVMnLFxuICAgIHZpZGVvU3JjOiAnL3ZpZGVvcy9tYXRlcmlhbHMtc2hvd2Nhc2UubXA0JyxcbiAgICBwb3N0ZXJTcmM6ICcvaW1hZ2VzL21hdGVyaWFscy1wb3N0ZXIud2VicCcsXG4gIH0sXG59O1xuXG5leHBvcnQgY29uc3QgbWV0YWxQYXJ0c1BhZ2UgPSB7XG4gIGhlcm86IHtcbiAgICBjYXB0aW9uOiAnMDQgLyBNRVRBTCBQQVJUUycsXG4gICAgaGVhZGxpbmU6ICdHRUFSUyAvIFNURUVMJyxcbiAgICBzdWJoZWFkOiAnTWFjaGluZWQgdGVldGgsIGJydXNoZWQgcGxhbmVzLCBvaWxlZCBiZXZlbHMsIGFuZCBjb29sIHNwZWN1bGFyIHNoYWRvdy4nLFxuICAgIGN0YVRleHQ6ICdWSUVXIENPTExFQ1RJT04nLFxuICAgIGN0YUhyZWY6ICcjY29sbGVjdGlvbicsXG4gICAgc2Vjb25kYXJ5Q3RhVGV4dDogJ05FWFQgVEhFTUUnLFxuICAgIHNlY29uZGFyeUN0YUhyZWY6ICcvJyxcbiAgICB2aWRlb1NyYzogJy92aWRlb3MvbWV0YWwtcGFydHMtaGVyby5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvbWV0YWwtcGFydHMtcG9zdGVyLndlYnAnLFxuICB9LFxuICBzaG93Y2FzZToge1xuICAgIGNhcHRpb246ICdBRVJPU1BBQ0UgR1JBREUnLFxuICAgIGhlYWRsaW5lOiAnQlVJTFQgVE8gRU5EVVJFJyxcbiAgICBzdWJoZWFkOiAnRGlzY292ZXIgcHJlY2lzaW9uIGVuZ2luZWVyaW5nJyxcbiAgICBjdGFUZXh0OiAnU0VFIENPTVBPTkVOVFMnLFxuICAgIHZpZGVvU3JjOiAnL3ZpZGVvcy9tZXRhbC1wYXJ0cy1zaG93Y2FzZS5tcDQnLFxuICAgIHBvc3RlclNyYzogJy9pbWFnZXMvbWV0YWwtcGFydHMtcG9zdGVyLndlYnAnLFxuICB9LFxuICBmZWF0dXJlZDoge1xuICAgIGNhcHRpb246ICdTSUdOQVRVUkUgQ09NUE9ORU5UJyxcbiAgICBoZWFkbGluZTogJ1RIRSBHRUFSIEFTU0VNQkxZJyxcbiAgICBib2R5OiAnTWFjaGluZWQgZnJvbSBzb2xpZCA2MDYxLVQ2IGFsdW1pbnVtIGJpbGxldCwgZWFjaCBnZWFyIGlzIGN1dCB0byBtaWNyb24tbGV2ZWwgcHJlY2lzaW9uLiBIYW5kLXBvbGlzaGVkIGFuZCBhc3NlbWJsZWQgYnkgZW5naW5lZXJzIHdobyB1bmRlcnN0YW5kIHRoYXQgcGVyZmVjdGlvbiBsaXZlcyBpbiB0aGUgZGV0YWlscy4nLFxuICAgIGN0YVRleHQ6ICdWSUVXIERFVEFJTFMnLFxuICAgIGltYWdlU3JjOiAnL2ltYWdlcy9tZXRhbC1wYXJ0cy1mZWF0dXJlZC5qcGcnLFxuICAgIGltYWdlQWx0OiAnUHJlY2lzaW9uIGdlYXIgYXNzZW1ibHknLFxuICAgIHJldmVyc2VkOiB0cnVlLFxuICB9LFxuICBjb2xsZWN0aW9uOiB7XG4gICAgY2FwdGlvbjogJ1RIRSBDT0xMRUNUSU9OJyxcbiAgICBoZWFkbGluZTogJ0NPTVBPTkVOVFMgRk9SIEVWRVJZIEJVSUxEJyxcbiAgICBwcm9kdWN0czogW1xuICAgICAgeyBuYW1lOiAnQ05DIEJlemVsJywgcHJpY2U6ICdGcm9tICQxNDUnLCBpbWFnZTogJy9pbWFnZXMvbWV0YWwtcGFydHMtcHJvZHVjdC0xLmpwZycgfSxcbiAgICAgIHsgbmFtZTogJ0dlYXIgU2V0JywgcHJpY2U6ICdGcm9tICQxODAnLCBpbWFnZTogJy9pbWFnZXMvbWV0YWwtcGFydHMtcHJvZHVjdC0yLmpwZycgfSxcbiAgICAgIHsgbmFtZTogJ0NvbnRyb2wgS25vYicsIHByaWNlOiAnRnJvbSAkNjUnLCBpbWFnZTogJy9pbWFnZXMvbWV0YWwtcGFydHMtcHJvZHVjdC0zLmpwZycgfSxcbiAgICBdLFxuICB9LFxuICBicmFuZDoge1xuICAgIGhlYWRsaW5lOiAnRU5HSU5FRVJFRCBQRVJGRUNUSU9OJyxcbiAgICBib2R5OiAnRnJvbSByYXcgYmlsbGV0IHRvIGZpbmlzaGVkIGNvbXBvbmVudCwgZXZlcnkgc3RlcCBpcyBjb250cm9sbGVkLCBtZWFzdXJlZCwgYW5kIHJlZmluZWQuIFdlIGJlbGlldmUgdGhhdCBlbmdpbmVlcmluZyBpcyBub3QganVzdCBhYm91dCBmdW5jdGlvbiDigJQgaXQgaXMgYWJvdXQgdGhlIHBvZXRyeSBvZiBwcmVjaXNpb24uJyxcbiAgICBjdGFUZXh0OiAnT1VSIFBST0NFU1MnLFxuICAgIHZpZGVvU3JjOiAnL3ZpZGVvcy9tZXRhbC1wYXJ0cy1oZXJvLm1wNCcsXG4gICAgcG9zdGVyU3JjOiAnL2ltYWdlcy9tZXRhbC1wYXJ0cy1wb3N0ZXIud2VicCcsXG4gIH0sXG4gIGluc3RhZ3JhbToge1xuICAgIGhlYWRsaW5lOiAnRk9MTE9XIFRIRSBCVUlMRCcsXG4gICAgYm9keTogJ0JlaGluZCB0aGUgbWFjaGluZSDigJQgb3VyIGVuZ2luZWVyaW5nIHByb2Nlc3MgZnJvbSBjb25jZXB0IHRvIGNyZWF0aW9uLicsXG4gICAgaGFuZGxlOiAnQG9wdWxlbmNlX21ldGFsJyxcbiAgICBjdGFUZXh0OiAnRk9MTE9XIFVTJyxcbiAgICB2aWRlb1NyYzogJy92aWRlb3MvbWV0YWwtcGFydHMtc2hvd2Nhc2UubXA0JyxcbiAgICBwb3N0ZXJTcmM6ICcvaW1hZ2VzL21ldGFsLXBhcnRzLXBvc3Rlci53ZWJwJyxcbiAgfSxcbn07XG4iXSwibWFwcGluZ3MiOiJBQUFPLGFBQU0sYUFBYTtBQUFBLEVBQ3hCLE1BQU07QUFBQSxJQUNKLFNBQVM7QUFBQSxJQUNULFVBQVU7QUFBQSxJQUNWLFNBQVM7QUFBQSxJQUNULFNBQVM7QUFBQSxJQUNULFNBQVM7QUFBQSxJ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

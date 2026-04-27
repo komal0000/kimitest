@@ -1,0 +1,248 @@
+import { createHotContext as __vite__createHotContext } from "/@vite/client";import.meta.hot = __vite__createHotContext("/src/components/Footer.tsx");import __vite__cjsImport0_react_jsxDevRuntime from "/node_modules/.vite/deps/react_jsx-dev-runtime.js?v=5ffaea0a"; const jsxDEV = __vite__cjsImport0_react_jsxDevRuntime["jsxDEV"];
+import { Link } from "/node_modules/.vite/deps/react-router-dom.js?v=98491900";
+import { ArrowRight } from "/node_modules/.vite/deps/lucide-react.js?v=5e380d72";
+const shopLinks = [
+  { label: "All Products", href: "/" },
+  { label: "New Arrivals", href: "/" },
+  { label: "Collections", href: "/" }
+];
+const companyLinks = [
+  { label: "Our Story", href: "/" },
+  { label: "Craftsmanship", href: "/" },
+  { label: "Contact", href: "/" }
+];
+const helpLinks = [
+  { label: "FAQ", href: "/" },
+  { label: "Shipping", href: "/" },
+  { label: "Returns", href: "/" }
+];
+export default function Footer() {
+  return /* @__PURE__ */ jsxDEV("footer", { "code-path": "src\\components\\Footer.tsx:24:5", className: "bg-[#30302d] py-20 px-[7vw]", children: /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:25:7", className: "max-w-[1600px] mx-auto", children: [
+    /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:26:9", className: "grid grid-cols-1 md:grid-cols-5 gap-10 md:gap-8 mb-16", children: [
+      /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:28:11", className: "md:col-span-2", children: [
+        /* @__PURE__ */ jsxDEV("p", { "code-path": "src\\components\\Footer.tsx:29:13", className: "font-body text-[1.125rem] font-normal text-[#a7a37d] mb-6", children: "Join our community" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 29,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:32:13", className: "flex items-center border-b border-[#a7a37d]/30 pb-2 max-w-sm", children: [
+          /* @__PURE__ */ jsxDEV(
+            "input",
+            {
+              "code-path": "src\\components\\Footer.tsx:33:15",
+              type: "email",
+              placeholder: "Enter your email",
+              className: "bg-transparent text-[#d1cfb9] font-body text-sm placeholder:text-[#a7a37d]/50 outline-none flex-1"
+            },
+            void 0,
+            false,
+            {
+              fileName: "A:/kimi/app/src/components/Footer.tsx",
+              lineNumber: 33,
+              columnNumber: 15
+            },
+            this
+          ),
+          /* @__PURE__ */ jsxDEV("button", { "code-path": "src\\components\\Footer.tsx:38:15", className: "text-[#a7a37d] hover:text-[#d1cfb9] transition-colors", children: /* @__PURE__ */ jsxDEV(ArrowRight, { "code-path": "src\\components\\Footer.tsx:39:17", size: 18 }, void 0, false, {
+            fileName: "A:/kimi/app/src/components/Footer.tsx",
+            lineNumber: 39,
+            columnNumber: 17
+          }, this) }, void 0, false, {
+            fileName: "A:/kimi/app/src/components/Footer.tsx",
+            lineNumber: 38,
+            columnNumber: 15
+          }, this)
+        ] }, void 0, true, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 32,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 28,
+        columnNumber: 11
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:45:11", children: [
+        /* @__PURE__ */ jsxDEV("p", { "code-path": "src\\components\\Footer.tsx:46:13", className: "font-body text-[14px] font-normal uppercase tracking-normal text-[#a7a37d] mb-4", children: "Shop" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 46,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("ul", { "code-path": "src\\components\\Footer.tsx:49:13", className: "space-y-3", children: shopLinks.map(
+          (link) => /* @__PURE__ */ jsxDEV("li", { "code-path": "src\\components\\Footer.tsx:51:17", children: /* @__PURE__ */ jsxDEV(
+            Link,
+            {
+              "code-path": "src\\components\\Footer.tsx:52:19",
+              to: link.href,
+              className: "font-body text-[14px] font-normal uppercase text-[#a7a37d] hover:text-[#d1cfb9] transition-colors",
+              children: link.label
+            },
+            void 0,
+            false,
+            {
+              fileName: "A:/kimi/app/src/components/Footer.tsx",
+              lineNumber: 52,
+              columnNumber: 19
+            },
+            this
+          ) }, link.label, false, {
+            fileName: "A:/kimi/app/src/components/Footer.tsx",
+            lineNumber: 51,
+            columnNumber: 15
+          }, this)
+        ) }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 49,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 45,
+        columnNumber: 11
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:64:11", children: [
+        /* @__PURE__ */ jsxDEV("p", { "code-path": "src\\components\\Footer.tsx:65:13", className: "font-body text-[14px] font-normal uppercase tracking-normal text-[#a7a37d] mb-4", children: "Company" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 65,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("ul", { "code-path": "src\\components\\Footer.tsx:68:13", className: "space-y-3", children: companyLinks.map(
+          (link) => /* @__PURE__ */ jsxDEV("li", { "code-path": "src\\components\\Footer.tsx:70:17", children: /* @__PURE__ */ jsxDEV(
+            Link,
+            {
+              "code-path": "src\\components\\Footer.tsx:71:19",
+              to: link.href,
+              className: "font-body text-[14px] font-normal uppercase text-[#a7a37d] hover:text-[#d1cfb9] transition-colors",
+              children: link.label
+            },
+            void 0,
+            false,
+            {
+              fileName: "A:/kimi/app/src/components/Footer.tsx",
+              lineNumber: 71,
+              columnNumber: 19
+            },
+            this
+          ) }, link.label, false, {
+            fileName: "A:/kimi/app/src/components/Footer.tsx",
+            lineNumber: 70,
+            columnNumber: 15
+          }, this)
+        ) }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 68,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 64,
+        columnNumber: 11
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:83:11", children: [
+        /* @__PURE__ */ jsxDEV("p", { "code-path": "src\\components\\Footer.tsx:84:13", className: "font-body text-[14px] font-normal uppercase tracking-normal text-[#a7a37d] mb-4", children: "Help" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 84,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV("ul", { "code-path": "src\\components\\Footer.tsx:87:13", className: "space-y-3", children: helpLinks.map(
+          (link) => /* @__PURE__ */ jsxDEV("li", { "code-path": "src\\components\\Footer.tsx:89:17", children: /* @__PURE__ */ jsxDEV(
+            Link,
+            {
+              "code-path": "src\\components\\Footer.tsx:90:19",
+              to: link.href,
+              className: "font-body text-[14px] font-normal uppercase text-[#a7a37d] hover:text-[#d1cfb9] transition-colors",
+              children: link.label
+            },
+            void 0,
+            false,
+            {
+              fileName: "A:/kimi/app/src/components/Footer.tsx",
+              lineNumber: 90,
+              columnNumber: 19
+            },
+            this
+          ) }, link.label, false, {
+            fileName: "A:/kimi/app/src/components/Footer.tsx",
+            lineNumber: 89,
+            columnNumber: 15
+          }, this)
+        ) }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 87,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 83,
+        columnNumber: 11
+      }, this)
+    ] }, void 0, true, {
+      fileName: "A:/kimi/app/src/components/Footer.tsx",
+      lineNumber: 26,
+      columnNumber: 9
+    }, this),
+    /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:103:9", className: "flex flex-col md:flex-row items-center justify-between pt-8 border-t border-[#a7a37d]/10", children: [
+      /* @__PURE__ */ jsxDEV("p", { "code-path": "src\\components\\Footer.tsx:104:11", className: "font-body text-[12px] font-light text-[#a7a37d]", children: "2025 Opulence. All rights reserved." }, void 0, false, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 104,
+        columnNumber: 11
+      }, this),
+      /* @__PURE__ */ jsxDEV("div", { "code-path": "src\\components\\Footer.tsx:107:11", className: "flex gap-6 mt-4 md:mt-0", children: [
+        /* @__PURE__ */ jsxDEV(Link, { "code-path": "src\\components\\Footer.tsx:108:13", to: "/", className: "font-body text-[12px] font-light text-[#a7a37d] hover:text-[#d1cfb9] transition-colors", children: "Privacy" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 108,
+          columnNumber: 13
+        }, this),
+        /* @__PURE__ */ jsxDEV(Link, { "code-path": "src\\components\\Footer.tsx:111:13", to: "/", className: "font-body text-[12px] font-light text-[#a7a37d] hover:text-[#d1cfb9] transition-colors", children: "Terms" }, void 0, false, {
+          fileName: "A:/kimi/app/src/components/Footer.tsx",
+          lineNumber: 111,
+          columnNumber: 13
+        }, this)
+      ] }, void 0, true, {
+        fileName: "A:/kimi/app/src/components/Footer.tsx",
+        lineNumber: 107,
+        columnNumber: 11
+      }, this)
+    ] }, void 0, true, {
+      fileName: "A:/kimi/app/src/components/Footer.tsx",
+      lineNumber: 103,
+      columnNumber: 9
+    }, this)
+  ] }, void 0, true, {
+    fileName: "A:/kimi/app/src/components/Footer.tsx",
+    lineNumber: 25,
+    columnNumber: 7
+  }, this) }, void 0, false, {
+    fileName: "A:/kimi/app/src/components/Footer.tsx",
+    lineNumber: 24,
+    columnNumber: 5
+  }, this);
+}
+_c = Footer;
+var _c;
+$RefreshReg$(_c, "Footer");
+import * as RefreshRuntime from "/@react-refresh";
+const inWebWorker = typeof WorkerGlobalScope !== "undefined" && self instanceof WorkerGlobalScope;
+if (import.meta.hot && !inWebWorker) {
+  if (!window.$RefreshReg$) {
+    throw new Error(
+      "@vitejs/plugin-react can't detect preamble. Something is wrong."
+    );
+  }
+  RefreshRuntime.__hmr_import(import.meta.url).then((currentExports) => {
+    RefreshRuntime.registerExportsForReactRefresh("A:/kimi/app/src/components/Footer.tsx", currentExports);
+    import.meta.hot.accept((nextExports) => {
+      if (!nextExports) return;
+      const invalidateMessage = RefreshRuntime.validateRefreshBoundaryAndEnqueueUpdate("A:/kimi/app/src/components/Footer.tsx", currentExports, nextExports);
+      if (invalidateMessage) import.meta.hot.invalidate(invalidateMessage);
+    });
+  });
+}
+function $RefreshReg$(type, id) {
+  return RefreshRuntime.register(type, "A:/kimi/app/src/components/Footer.tsx " + id);
+}
+function $RefreshSig$() {
+  return RefreshRuntime.createSignatureFunctionForTransform();
+}
+
+//# sourceMappingURL=data:application/json;base64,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QTtBQUFBO0FBQUEsVUFLQSxLQU5tQk0sS0FBQU4sT0FBbkI7QUFBQTtBQUFBO0FBQUE7QUFBQSxpQkFPQTtBQUFBLFFBQ0EsS0FWQTtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBV0E7QUFBQSxXQWZBO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFnQkE7QUFBQSxTQXpFQTtBQUFBO0FBQUE7QUFBQTtBQUFBLFdBMEVBO0FBQUEsSUFHQSxrRkFBWSx1R0FDWjtBQUFBLHVGQUFZLGlIQUFaO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFFQTtBQUFBLE1BQ0EsbUZBQWMsc0NBQ2Q7QUFBQSwwRkFBaUIscUlBQWpCO0FBQUE7QUFBQTtBQUFBO0FBQUEsZUFFQTtBQUFBLFFBQ0Esa0ZBQWlCLG1JQUFqQjtBQUFBO0FBQUE7QUFBQTtBQUFBLGVBRUE7QUFBQSxXQU5BO0FBQUE7QUFBQTtBQUFBO0FBQUEsYUFPQTtBQUFBLFNBWEE7QUFBQTtBQUFBO0FBQUE7QUFBQSxXQVlBO0FBQUEsT0ExRkE7QUFBQTtBQUFBO0FBQUE7QUFBQSxTQTJGQSxLQTVGQTtBQUFBO0FBQUE7QUFBQTtBQUFBLFNBNkZBO0FBRUE7QUFBQU8sS0FqR0FIO0FBQUEsSUFBQUc7QUFBQSxhQUFBQSxJQUFBIiwibmFtZXMiOlsiTGluayIsIkFycm93UmlnaHQiLCJzaG9wTGlua3MiLCJsYWJlbCIsImhyZWYiLCJjb21wYW55TGlua3MiLCJoZWxwTGlua3MiLCJGb290ZXIiLCJtYXAiLCJsaW5rIiwiX2MiXSwiaWdub3JlTGlzdCI6W10sInNvdXJjZXMiOlsiRm9vdGVyLnRzeCJdLCJzb3VyY2VzQ29udGVudCI6WyJpbXBvcnQgeyBMaW5rIH0gZnJvbSAncmVhY3Qtcm91dGVyLWRvbSc7XG5pbXBvcnQgeyBBcnJvd1JpZ2h0IH0gZnJvbSAnbHVjaWRlLXJlYWN0JztcblxuY29uc3Qgc2hvcExpbmtzID0gW1xuICB7IGxhYmVsOiAnQWxsIFByb2R1Y3RzJywgaHJlZjogJy8nIH0sXG4gIHsgbGFiZWw6ICdOZXcgQXJyaXZhbHMnLCBocmVmOiAnLycgfSxcbiAgeyBsYWJlbDogJ0NvbGxlY3Rpb25zJywgaHJlZjogJy8nIH0sXG5dO1xuXG5jb25zdCBjb21wYW55TGlua3MgPSBbXG4gIHsgbGFiZWw6ICdPdXIgU3RvcnknLCBocmVmOiAnLycgfSxcbiAgeyBsYWJlbDogJ0NyYWZ0c21hbnNoaXAnLCBocmVmOiAnLycgfSxcbiAgeyBsYWJlbDogJ0NvbnRhY3QnLCBocmVmOiAnLycgfSxcbl07XG5cbmNvbnN0IGhlbHBMaW5rcyA9IFtcbiAgeyBsYWJlbDogJ0ZBUScsIGhyZWY6ICcvJyB9LFxuICB7IGxhYmVsOiAnU2hpcHBpbmcnLCBocmVmOiAnLycgfSxcbiAgeyBsYWJlbDogJ1JldHVybnMnLCBocmVmOiAnLycgfSxcbl07XG5cbmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEZvb3RlcigpIHtcbiAgcmV0dXJuIChcbiAgICA8Zm9vdGVyIGNsYXNzTmFtZT1cImJnLVsjMzAzMDJkXSBweS0yMCBweC1bN3Z3XVwiPlxuICAgICAgPGRpdiBjbGFzc05hbWU9XCJtYXgtdy1bMTYwMHB4XSBteC1hdXRvXCI+XG4gICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZ3JpZCBncmlkLWNvbHMtMSBtZDpncmlkLWNvbHMtNSBnYXAtMTAgbWQ6Z2FwLTggbWItMTZcIj5cbiAgICAgICAgICB7LyogTmV3c2xldHRlciAqL31cbiAgICAgICAgICA8ZGl2IGNsYXNzTmFtZT1cIm1kOmNvbC1zcGFuLTJcIj5cbiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cImZvbnQtYm9keSB0ZXh0LVsxLjEyNXJlbV0gZm9udC1ub3JtYWwgdGV4dC1bI2E3YTM3ZF0gbWItNlwiPlxuICAgICAgICAgICAgICBKb2luIG91ciBjb21tdW5pdHlcbiAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBpdGVtcy1jZW50ZXIgYm9yZGVyLWIgYm9yZGVyLVsjYTdhMzdkXS8zMCBwYi0yIG1heC13LXNtXCI+XG4gICAgICAgICAgICAgIDxpbnB1dFxuICAgICAgICAgICAgICAgIHR5cGU9XCJlbWFpbFwiXG4gICAgICAgICAgICAgICAgcGxhY2Vob2xkZXI9XCJFbnRlciB5b3VyIGVtYWlsXCJcbiAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJiZy10cmFuc3BhcmVudCB0ZXh0LVsjZDFjZmI5XSBmb250LWJvZHkgdGV4dC1zbSBwbGFjZWhvbGRlcjp0ZXh0LVsjYTdhMzdkXS81MCBvdXRsaW5lLW5vbmUgZmxleC0xXCJcbiAgICAgICAgICAgICAgLz5cbiAgICAgICAgICAgICAgPGJ1dHRvbiBjbGFzc05hbWU9XCJ0ZXh0LVsjYTdhMzdkXSBob3Zlcjp0ZXh0LVsjZDFjZmI5XSB0cmFuc2l0aW9uLWNvbG9yc1wiPlxuICAgICAgICAgICAgICAgIDxBcnJvd1JpZ2h0IHNpemU9ezE4fSAvPlxuICAgICAgICAgICAgICA8L2J1dHRvbj5cbiAgICAgICAgICAgIDwvZGl2PlxuICAgICAgICAgIDwvZGl2PlxuXG4gICAgICAgICAgey8qIFNob3AgKi99XG4gICAgICAgICAgPGRpdj5cbiAgICAgICAgICAgIDxwIGNsYXNzTmFtZT1cImZvbnQtYm9keSB0ZXh0LVsxNHB4XSBmb250LW5vcm1hbCB1cHBlcmNhc2UgdHJhY2tpbmctbm9ybWFsIHRleHQtWyNhN2EzN2RdIG1iLTRcIj5cbiAgICAgICAgICAgICAgU2hvcFxuICAgICAgICAgICAgPC9wPlxuICAgICAgICAgICAgPHVsIGNsYXNzTmFtZT1cInNwYWNlLXktM1wiPlxuICAgICAgICAgICAgICB7c2hvcExpbmtzLm1hcCgobGluaykgPT4gKFxuICAgICAgICAgICAgICAgIDxsaSBrZXk9e2xpbmsubGFiZWx9PlxuICAgICAgICAgICAgICAgICAgPExpbmtcbiAgICAgICAgICAgICAgICAgICAgdG89e2xpbmsuaHJlZn1cbiAgICAgICAgICAgICAgICAgICAgY2xhc3NOYW1lPVwiZm9udC1ib2R5IHRleHQtWzE0cHhdIGZvbnQtbm9ybWFsIHVwcGVyY2FzZSB0ZXh0LVsjYTdhMzdkXSBob3Zlcjp0ZXh0LVsjZDFjZmI5XSB0cmFuc2l0aW9uLWNvbG9yc1wiXG4gICAgICAgICAgICAgICAgICA+XG4gICAgICAgICAgICAgICAgICAgIHtsaW5rLmxhYmVsfVxuICAgICAgICAgICAgICAgICAgPC9MaW5rPlxuICAgICAgICAgICAgICAgIDwvbGk+XG4gICAgICAgICAgICAgICkpfVxuICAgICAgICAgICAgPC91bD5cbiAgICAgICAgICA8L2Rpdj5cblxuICAgICAgICAgIHsvKiBDb21wYW55ICovfVxuICAgICAgICAgIDxkaXY+XG4gICAgICAgICAgICA8cCBjbGFzc05hbWU9XCJmb250LWJvZHkgdGV4dC1bMTRweF0gZm9udC1ub3JtYWwgdXBwZXJjYXNlIHRyYWNraW5nLW5vcm1hbCB0ZXh0LVsjYTdhMzdkXSBtYi00XCI+XG4gICAgICAgICAgICAgIENvbXBhbnlcbiAgICAgICAgICAgIDwvcD5cbiAgICAgICAgICAgIDx1bCBjbGFzc05hbWU9XCJzcGFjZS15LTNcIj5cbiAgICAgICAgICAgICAge2NvbXBhbnlMaW5rcy5tYXAoKGxpbmspID0+IChcbiAgICAgICAgICAgICAgICA8bGkga2V5PXtsaW5rLmxhYmVsfT5cbiAgICAgICAgICAgICAgICAgIDxMaW5rXG4gICAgICAgICAgICAgICAgICAgIHRvPXtsaW5rLmhyZWZ9XG4gICAgICAgICAgICAgICAgICAgIGNsYXNzTmFtZT1cImZvbnQtYm9keSB0ZXh0LVsxNHB4XSBmb250LW5vcm1hbCB1cHBlcmNhc2UgdGV4dC1bI2E3YTM3ZF0gaG92ZXI6dGV4dC1bI2QxY2ZiOV0gdHJhbnNpdGlvbi1jb2xvcnNcIlxuICAgICAgICAgICAgICAgICAgPlxuICAgICAgICAgICAgICAgICAgICB7bGluay5sYWJlbH1cbiAgICAgICAgICAgICAgICAgIDwvTGluaz5cbiAgICAgICAgICAgICAgICA8L2xpPlxuICAgICAgICAgICAgICApKX1cbiAgICAgICAgICAgIDwvdWw+XG4gICAgICAgICAgPC9kaXY+XG5cbiAgICAgICAgICB7LyogSGVscCAqL31cbiAgICAgICAgICA8ZGl2PlxuICAgICAgICAgICAgPHAgY2xhc3NOYW1lPVwiZm9udC1ib2R5IHRleHQtWzE0cHhdIGZvbnQtbm9ybWFsIHVwcGVyY2FzZSB0cmFja2luZy1ub3JtYWwgdGV4dC1bI2E3YTM3ZF0gbWItNFwiPlxuICAgICAgICAgICAgICBIZWxwXG4gICAgICAgICAgICA8L3A+XG4gICAgICAgICAgICA8dWwgY2xhc3NOYW1lPVwic3BhY2UteS0zXCI+XG4gICAgICAgICAgICAgIHtoZWxwTGlua3MubWFwKChsaW5rKSA9PiAoXG4gICAgICAgICAgICAgICAgPGxpIGtleT17bGluay5sYWJlbH0+XG4gICAgICAgICAgICAgICAgICA8TGlua1xuICAgICAgICAgICAgICAgICAgICB0bz17bGluay5ocmVmfVxuICAgICAgICAgICAgICAgICAgICBjbGFzc05hbWU9XCJmb250LWJvZHkgdGV4dC1bMTRweF0gZm9udC1ub3JtYWwgdXBwZXJjYXNlIHRleHQtWyNhN2EzN2RdIGhvdmVyOnRleHQtWyNkMWNmYjldIHRyYW5zaXRpb24tY29sb3JzXCJcbiAgICAgICAgICAgICAgICAgID5cbiAgICAgICAgICAgICAgICAgICAge2xpbmsubGFiZWx9XG4gICAgICAgICAgICAgICAgICA8L0xpbms+XG4gICAgICAgICAgICAgICAgPC9saT5cbiAgICAgICAgICAgICAgKSl9XG4gICAgICAgICAgICA8L3VsPlxuICAgICAgICAgIDwvZGl2PlxuICAgICAgICA8L2Rpdj5cblxuICAgICAgICB7LyogQm90dG9tIGJhciAqL31cbiAgICAgICAgPGRpdiBjbGFzc05hbWU9XCJmbGV4IGZsZXgtY29sIG1kOmZsZXgtcm93IGl0ZW1zLWNlbnRlciBqdXN0aWZ5LWJldHdlZW4gcHQtOCBib3JkZXItdCBib3JkZXItWyNhN2EzN2RdLzEwXCI+XG4gICAgICAgICAgPHAgY2xhc3NOYW1lPVwiZm9udC1ib2R5IHRleHQtWzEycHhdIGZvbnQtbGlnaHQgdGV4dC1bI2E3YTM3ZF1cIj5cbiAgICAgICAgICAgIDIwMjUgT3B1bGVuY2UuIEFsbCByaWdodHMgcmVzZXJ2ZWQuXG4gICAgICAgICAgPC9wPlxuICAgICAgICAgIDxkaXYgY2xhc3NOYW1lPVwiZmxleCBnYXAtNiBtdC00IG1kOm10LTBcIj5cbiAgICAgICAgICAgIDxMaW5rIHRvPVwiL1wiIGNsYXNzTmFtZT1cImZvbnQtYm9keSB0ZXh0LVsxMnB4XSBmb250LWxpZ2h0IHRleHQtWyNhN2EzN2RdIGhvdmVyOnRleHQtWyNkMWNmYjldIHRyYW5zaXRpb24tY29sb3JzXCI+XG4gICAgICAgICAgICAgIFByaXZhY3lcbiAgICAgICAgICAgIDwvTGluaz5cbiAgICAgICAgICAgIDxMaW5rIHRvPVwiL1wiIGNsYXNzTmFtZT1cImZvbnQtYm9keSB0ZXh0LVsxMnB4XSBmb250LWxpZ2h0IHRleHQtWyNhN2EzN2RdIGhvdmVyOnRleHQtWyNkMWNmYjldIHRyYW5zaXRpb24tY29sb3JzXCI+XG4gICAgICAgICAgICAgIFRlcm1zXG4gICAgICAgICAgICA8L0xpbms+XG4gICAgICAgICAgPC9kaXY+XG4gICAgICAgIDwvZGl2PlxuICAgICAgPC9kaXY+XG4gICAgPC9mb290ZXI+XG4gICk7XG59XG4iXSwiZmlsZSI6IkE6L2tpbWkvYXBwL3NyYy9jb21wb25lbnRzL0Zvb3Rlci50c3gifQ==
